@@ -129,19 +129,6 @@ Exported the cleaned dataset for dashboard development.
 
 ---
 
-## Skills Demonstrated
-
-- Data Cleaning
-- Data Validation
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Business Insight Generation
-- Feature Engineering
-- Pandas
-- Matplotlib
-
----
-
 ## Author
 
 Dendi Heriawan
