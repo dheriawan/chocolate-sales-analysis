@@ -126,9 +126,3 @@ Exported the cleaned dataset for dashboard development.
 - A few countries contributed the majority of total revenue.
 - Certain sales representatives consistently outperformed others.
 - Products with higher prices per box were not always the highest revenue generators, highlighting the impact of sales volume.
-
----
-
-## Author
-
-Dendi Heriawan
